@@ -1,0 +1,234 @@
+Country_ISO,Country_Name,Region,Income_Group,Entity_Type
+ABW,Aruba,Latin America & Caribbean,High income,Current Country
+AFG,Afghanistan,Middle East & North Africa,Low income,Current Country
+AGO,Angola,Sub-Saharan Africa,Lower middle income,Current Country
+ALB,Albania,Europe & Central Asia,Upper middle income,Current Country
+AND,Andorra,Europe & Central Asia,High income,Current Country
+ARE,United Arab Emirates,Middle East & North Africa,High income,Current Country
+ARG,Argentina,Latin America & Caribbean,Upper middle income,Current Country
+ARM,Armenia,Europe & Central Asia,Upper middle income,Current Country
+ASM,American Samoa,East Asia & Pacific,High income,Current Country
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,Current Country
+AUS,Australia,East Asia & Pacific,High income,Current Country
+AUT,Austria,Europe & Central Asia,High income,Current Country
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,Current Country
+BDI,Burundi,Sub-Saharan Africa,Low income,Current Country
+BEL,Belgium,Europe & Central Asia,High income,Current Country
+BEN,Benin,Sub-Saharan Africa,Lower middle income,Current Country
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,Current Country
+BGD,Bangladesh,South Asia,Lower middle income,Current Country
+BGR,Bulgaria,Europe & Central Asia,High income,Current Country
+BHR,Bahrain,Middle East & North Africa,High income,Current Country
+BHS,"Bahamas, The",Latin America & Caribbean,High income,Current Country
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,Current Country
+BLR,Belarus,Europe & Central Asia,Upper middle income,Current Country
+BLZ,Belize,Latin America & Caribbean,Upper middle income,Current Country
+BMU,Bermuda,North America,High income,Current Country
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,Current Country
+BRA,Brazil,Latin America & Caribbean,Upper middle income,Current Country
+BRB,Barbados,Latin America & Caribbean,High income,Current Country
+BRN,Brunei Darussalam,East Asia & Pacific,High income,Current Country
+BTN,Bhutan,South Asia,Lower middle income,Current Country
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,Current Country
+CAF,Central African Republic,Sub-Saharan Africa,Low income,Current Country
+CAN,Canada,North America,High income,Current Country
+CHE,Switzerland,Europe & Central Asia,High income,Current Country
+CHI,Channel Islands,Europe & Central Asia,High income,Current Country
+CHL,Chile,Latin America & Caribbean,High income,Current Country
+CHN,China,East Asia & Pacific,Upper middle income,Current Country
+CIV,Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,Current Country
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,Current Country
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,Current Country
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,Current Country
+COL,Colombia,Latin America & Caribbean,Upper middle income,Current Country
+COM,Comoros,Sub-Saharan Africa,Lower middle income,Current Country
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,Current Country
+CRI,Costa Rica,Latin America & Caribbean,High income,Current Country
+CUB,Cuba,Latin America & Caribbean,Upper middle income,Current Country
+CUW,Curaçao,Latin America & Caribbean,High income,Current Country
+CYM,Cayman Islands,Latin America & Caribbean,High income,Current Country
+CYP,Cyprus,Europe & Central Asia,High income,Current Country
+CZE,Czechia,Europe & Central Asia,High income,Current Country
+DEU,Germany,Europe & Central Asia,High income,Current Country
+DJI,Djibouti,Middle East & North Africa,Lower middle income,Current Country
+DMA,Dominica,Latin America & Caribbean,Upper middle income,Current Country
+DNK,Denmark,Europe & Central Asia,High income,Current Country
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,Current Country
+DZA,Algeria,Middle East & North Africa,Upper middle income,Current Country
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,Current Country
+EGY,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,Current Country
+ERI,Eritrea,Sub-Saharan Africa,Low income,Current Country
+ESP,Spain,Europe & Central Asia,High income,Current Country
+EST,Estonia,Europe & Central Asia,High income,Current Country
+ETH,Ethiopia,Sub-Saharan Africa,,Current Country
+FIN,Finland,Europe & Central Asia,High income,Current Country
+FJI,Fiji,East Asia & Pacific,Upper middle income,Current Country
+FRA,France,Europe & Central Asia,High income,Current Country
+FRO,Faroe Islands,Europe & Central Asia,High income,Current Country
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income,Current Country
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,Current Country
+GBR,United Kingdom,Europe & Central Asia,High income,Current Country
+GEO,Georgia,Europe & Central Asia,Upper middle income,Current Country
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,Current Country
+GIB,Gibraltar,Europe & Central Asia,High income,Current Country
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,Current Country
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,Current Country
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,Current Country
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,Current Country
+GRC,Greece,Europe & Central Asia,High income,Current Country
+GRD,Grenada,Latin America & Caribbean,Upper middle income,Current Country
+GRL,Greenland,Europe & Central Asia,High income,Current Country
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,Current Country
+GUM,Guam,East Asia & Pacific,High income,Current Country
+GUY,Guyana,Latin America & Caribbean,High income,Current Country
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,Current Country
+HND,Honduras,Latin America & Caribbean,Lower middle income,Current Country
+HRV,Croatia,Europe & Central Asia,High income,Current Country
+HTI,Haiti,Latin America & Caribbean,Lower middle income,Current Country
+HUN,Hungary,Europe & Central Asia,High income,Current Country
+IDN,Indonesia,East Asia & Pacific,Upper middle income,Current Country
+IMN,Isle of Man,Europe & Central Asia,High income,Current Country
+IND,India,South Asia,Lower middle income,Current Country
+IRL,Ireland,Europe & Central Asia,High income,Current Country
+IRN,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,Current Country
+IRQ,Iraq,Middle East & North Africa,Upper middle income,Current Country
+ISL,Iceland,Europe & Central Asia,High income,Current Country
+ISR,Israel,Middle East & North Africa,High income,Current Country
+ITA,Italy,Europe & Central Asia,High income,Current Country
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,Current Country
+JOR,Jordan,Middle East & North Africa,Lower middle income,Current Country
+JPN,Japan,East Asia & Pacific,High income,Current Country
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,Current Country
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,Current Country
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,Current Country
+KHM,Cambodia,East Asia & Pacific,Lower middle income,Current Country
+KIR,Kiribati,East Asia & Pacific,Lower middle income,Current Country
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,Current Country
+KOR,"Korea, Rep.",East Asia & Pacific,High income,Current Country
+KWT,Kuwait,Middle East & North Africa,High income,Current Country
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,Current Country
+LBN,Lebanon,Middle East & North Africa,Lower middle income,Current Country
+LBR,Liberia,Sub-Saharan Africa,Low income,Current Country
+LBY,Libya,Middle East & North Africa,Upper middle income,Current Country
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,Current Country
+LIE,Liechtenstein,Europe & Central Asia,High income,Current Country
+LKA,Sri Lanka,South Asia,Lower middle income,Current Country
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,Current Country
+LTU,Lithuania,Europe & Central Asia,High income,Current Country
+LUX,Luxembourg,Europe & Central Asia,High income,Current Country
+LVA,Latvia,Europe & Central Asia,High income,Current Country
+MAC,"Macao SAR, China",East Asia & Pacific,High income,Current Country
+MAF,St. Martin (French part),Latin America & Caribbean,High income,Current Country
+MAR,Morocco,Middle East & North Africa,Lower middle income,Current Country
+MCO,Monaco,Europe & Central Asia,High income,Current Country
+MDA,Moldova,Europe & Central Asia,Upper middle income,Current Country
+MDG,Madagascar,Sub-Saharan Africa,Low income,Current Country
+MDV,Maldives,South Asia,Upper middle income,Current Country
+MEX,Mexico,Latin America & Caribbean,Upper middle income,Current Country
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,Current Country
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,Current Country
+MLI,Mali,Sub-Saharan Africa,Low income,Current Country
+MLT,Malta,Middle East & North Africa,High income,Current Country
+MMR,Myanmar,East Asia & Pacific,Lower middle income,Current Country
+MNE,Montenegro,Europe & Central Asia,Upper middle income,Current Country
+MNG,Mongolia,East Asia & Pacific,Upper middle income,Current Country
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,Current Country
+MOZ,Mozambique,Sub-Saharan Africa,Low income,Current Country
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,Current Country
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,Current Country
+MWI,Malawi,Sub-Saharan Africa,Low income,Current Country
+MYS,Malaysia,East Asia & Pacific,Upper middle income,Current Country
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,Current Country
+NCL,New Caledonia,East Asia & Pacific,High income,Current Country
+NER,Niger,Sub-Saharan Africa,Low income,Current Country
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,Current Country
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,Current Country
+NLD,Netherlands,Europe & Central Asia,High income,Current Country
+NOR,Norway,Europe & Central Asia,High income,Current Country
+NPL,Nepal,South Asia,Lower middle income,Current Country
+NRU,Nauru,East Asia & Pacific,High income,Current Country
+NZL,New Zealand,East Asia & Pacific,High income,Current Country
+OMN,Oman,Middle East & North Africa,High income,Current Country
+PAK,Pakistan,Middle East & North Africa,Lower middle income,Current Country
+PAN,Panama,Latin America & Caribbean,High income,Current Country
+PER,Peru,Latin America & Caribbean,Upper middle income,Current Country
+PHL,Philippines,East Asia & Pacific,Lower middle income,Current Country
+PLW,Palau,East Asia & Pacific,High income,Current Country
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,Current Country
+POL,Poland,Europe & Central Asia,High income,Current Country
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,Current Country
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Current Country
+PRT,Portugal,Europe & Central Asia,High income,Current Country
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,Current Country
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,Current Country
+PYF,French Polynesia,East Asia & Pacific,High income,Current Country
+QAT,Qatar,Middle East & North Africa,High income,Current Country
+ROU,Romania,Europe & Central Asia,High income,Current Country
+RUS,Russian Federation,Europe & Central Asia,High income,Current Country
+RWA,Rwanda,Sub-Saharan Africa,Low income,Current Country
+SAU,Saudi Arabia,Middle East & North Africa,High income,Current Country
+SDN,Sudan,Sub-Saharan Africa,Low income,Current Country
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,Current Country
+SGP,Singapore,East Asia & Pacific,High income,Current Country
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,Current Country
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,Current Country
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,Current Country
+SMR,San Marino,Europe & Central Asia,High income,Current Country
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,Current Country
+SRB,Serbia,Europe & Central Asia,Upper middle income,Current Country
+SSD,South Sudan,Sub-Saharan Africa,Low income,Current Country
+STP,São Tomé and Principe,Sub-Saharan Africa,Lower middle income,Current Country
+SUR,Suriname,Latin America & Caribbean,Upper middle income,Current Country
+SVK,Slovak Republic,Europe & Central Asia,High income,Current Country
+SVN,Slovenia,Europe & Central Asia,High income,Current Country
+SWE,Sweden,Europe & Central Asia,High income,Current Country
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,Current Country
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,Current Country
+SYC,Seychelles,Sub-Saharan Africa,High income,Current Country
+SYR,Syrian Arab Republic,Middle East & North Africa,Low income,Current Country
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,Current Country
+TCD,Chad,Sub-Saharan Africa,Low income,Current Country
+TGO,Togo,Sub-Saharan Africa,Low income,Current Country
+THA,Thailand,East Asia & Pacific,Upper middle income,Current Country
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,Current Country
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,Current Country
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,Current Country
+TON,Tonga,East Asia & Pacific,Upper middle income,Current Country
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,Current Country
+TUN,Tunisia,Middle East & North Africa,Lower middle income,Current Country
+TUR,Türkiye,Europe & Central Asia,Upper middle income,Current Country
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,Current Country
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,Current Country
+UGA,Uganda,Sub-Saharan Africa,Low income,Current Country
+UKR,Ukraine,Europe & Central Asia,Upper middle income,Current Country
+URY,Uruguay,Latin America & Caribbean,High income,Current Country
+USA,United States,North America,High income,Current Country
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,Current Country
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Current Country
+VEN,"Venezuela, RB",Latin America & Caribbean,,Current Country
+VGB,British Virgin Islands,Latin America & Caribbean,High income,Current Country
+VIR,Virgin Islands (US),Latin America & Caribbean,High income,Current Country
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,Current Country
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,Current Country
+WSM,Samoa,East Asia & Pacific,Upper middle income,Current Country
+XKX,Kosovo,Europe & Central Asia,Upper middle income,Current Country
+YEM,"Yemen, Rep.",Middle East & North Africa,Low income,Current Country
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,Current Country
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,Current Country
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,Current Country
+AIA,Anguilla,Latin America & Caribbean,,Territory
+COK,Cook Islands,East Asia & Pacific,,Territory
+MSR,Montserrat,Latin America & Caribbean,,Territory
+MTQ,Martinique,Latin America & Caribbean,,Territory
+MYT,Mayotte,Sub-Saharan Africa,,Territory
+WLF,Wallis and Futuna,East Asia & Pacific,,Territory
+FLK,Falkland Islands,Latin America & Caribbean,,Territory
+GUF,French Guiana,Latin America & Caribbean,,Territory
+GLP,Guadeloupe,Latin America & Caribbean,,Territory
+NIU,Niue,East Asia & Pacific,,Territory
+REU,Reunion,Sub-Saharan Africa,,Territory
+SHN,Saint Helena,Sub-Saharan Africa,,Territory
+SPM,Saint Pierre and Miquelon,North America,,Territory
+ESH,Western Sahara,Middle East & North Africa,,Territory
+ATA,Antarctica,,,Territory
+TWN,Taiwan,East Asia & Pacific,,Territory

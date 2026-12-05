@@ -1,0 +1,27 @@
+Event_ID,Date,Event,Category,Region,Impact_Direction,Impact_Strength,Short_Description,Primary_Source,Country,Country_ISO,Impact_Score
+1,1990-08-02,Iraq Invades Kuwait,Military Conflict,Middle East,Bullish,Strong,"Iraq invaded Kuwait, creating a major oil supply disruption risk.",IEA,,,2
+2,1991-01-17,Gulf War Begins,Military Conflict,Middle East,Bullish,Strong,Coalition military operations began during the Gulf oil supply crisis.,IEA,,,2
+3,1997-07-02,Asian Financial Crisis Begins,Economic Crisis,Asia,Bearish,Strong,Asian economic contraction weakened regional and global oil demand.,World Bank,,,2
+4,2001-09-11,September 11 Attacks,Terror Attack,North America,Bearish,Strong,The attacks increased economic uncertainty and weakened travel demand.,EIA,United States,USA,2
+5,2003-03-20,Iraq War Begins,Military Conflict,Middle East,Bullish,Strong,War in Iraq raised concerns over Middle Eastern oil supply.,EIA,,,2
+6,2005-08-29,Hurricane Katrina Hits US Gulf Coast,Natural Disaster,North America,Bullish,Strong,The hurricane disrupted Gulf oil production and refinery operations.,IEA,United States,USA,2
+7,2008-09-15,Global Financial Crisis Intensifies,Economic Crisis,Global,Bearish,Strong,The global recession sharply weakened oil demand and prices.,OPEC,,,2
+8,2011-02-15,Libyan Civil War Begins,Military Conflict,Africa,Bullish,Strong,Conflict caused prolonged disruption to Libyan oil supply.,IEA,,,2
+9,2011-03-11,Fukushima Nuclear Disaster,Natural Disaster,Asia,Bullish,Moderate,Japan's energy system disruption altered fossil fuel demand.,IEA,,,1
+10,2012-07-01,EU Iran Oil Embargo Takes Effect,Sanctions,Middle East,Bullish,Strong,Restrictions reduced access to Iranian crude oil exports.,EIA,,,2
+11,2014-11-27,OPEC Maintains Production Target,OPEC Decision,Global,Bearish,Strong,OPEC maintained production amid excess supply and falling oil prices.,OPEC,,,2
+12,2015-07-14,Iran Nuclear Deal Signed,Agreement,Middle East,Bearish,Moderate,The JCPOA increased expectations of future Iranian oil supply.,EIA,,,1
+13,2016-11-30,OPEC Agrees Production Cut,OPEC Decision,Global,Bullish,Strong,OPEC agreed production adjustments to support oil market stability.,OPEC,,,2
+14,2018-05-08,United States Withdraws from JCPOA,Sanctions,Middle East,Bullish,Strong,Renewed sanctions increased pressure on Iranian oil exports.,EIA,,,2
+15,2019-09-14,Abqaiq and Khurais Attack,Terror Attack,Middle East,Bullish,Strong,Attacks disrupted major Saudi oil processing facilities.,EIA,,,2
+16,2020-03-11,WHO Declares COVID-19 Pandemic,Pandemic,Global,Bearish,Strong,Global restrictions caused an unprecedented collapse in oil demand.,IEA,,,2
+17,2020-04-12,Historic OPEC+ Production Cut,OPEC Decision,Global,Bullish,Strong,OPEC+ agreed historic production adjustments to stabilise the oil market.,OPEC,,,2
+18,2021-07-18,OPEC+ Agrees Gradual Output Increase,OPEC Decision,Global,Bearish,Moderate,OPEC+ agreed gradual monthly production increases.,OPEC,,,1
+19,2022-02-24,Russia Invades Ukraine,Military Conflict,Europe,Bullish,Strong,The invasion triggered major disruption risks and sanctions on Russian energy.,IEA,,,2
+20,2022-12-05,EU Embargo on Russian Seaborne Crude,Sanctions,Europe,Bullish,Strong,European restrictions reshaped Russian crude oil trade flows.,IEA,,,2
+21,2023-04-02,OPEC+ Announces Voluntary Production Cuts,OPEC Decision,Global,Bullish,Strong,Several OPEC+ producers announced additional voluntary output cuts.,OPEC,,,2
+22,2023-10-07,Israel-Hamas Conflict Begins,Military Conflict,Middle East,Bullish,Moderate,Conflict increased geopolitical risk concerns across the Middle East.,IEA,,,1
+23,2023-11-30,OPEC+ Announces Additional Voluntary Cuts,OPEC Decision,Global,Bullish,Strong,Several OPEC+ countries announced additional voluntary cuts.,OPEC,,,2
+24,2024-01-12,Red Sea Shipping Disruption Escalates,Transport Disruption,Middle East,Bullish,Moderate,Tanker diversions around the Red Sea increased shipping disruption and risk.,IEA,,,1
+25,2024-04-13,Iran Launches Direct Attack on Israel,Military Conflict,Middle East,Bullish,Strong,Direct confrontation increased concerns over regional oil supply risks.,IEA,,,2
+26,2025-06-13,Israel-US Strikes on Iran (Twelve-Day War),Military Conflict,Middle East,Bullish,Strong,"Israel launched strikes on Iranian nuclear and military sites on June 13; the US struck three Iranian nuclear facilities on June 22. A ceasefire was announced June 24, 2025.",Congressional Research Service,,,2

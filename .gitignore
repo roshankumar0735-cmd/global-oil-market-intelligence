@@ -1,0 +1,21 @@
+# Environment and secrets
+.venv/
+.env
+.env.*
+
+# Python and Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Data kept local: raw and first-pass cleaned files
+data/raw/
+data/cleaned/
+
+# Power BI file (excluded for now; delete this line later to add it)
+*.pbix

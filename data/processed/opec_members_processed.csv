@@ -1,0 +1,20 @@
+Country,Country_ISO,Start_Year,End_Year,Region,Is_Current_Member
+Algeria,DZA,1990,2025,Africa,True
+Angola,AGO,2007,2023,Africa,False
+Congo,COG,2018,2025,Africa,True
+Ecuador,ECU,1990,1992,South America,False
+Ecuador,ECU,2007,2019,South America,False
+Equatorial Guinea,GNQ,2017,2025,Africa,True
+Gabon,GAB,1990,1994,Africa,False
+Gabon,GAB,2016,2025,Africa,True
+Iran,IRN,1990,2025,Middle East,True
+Iraq,IRQ,1990,2025,Middle East,True
+Indonesia,IDN,1990,2008,Asia,False
+Indonesia,IDN,2016,2016,Asia,False
+Kuwait,KWT,1990,2025,Middle East,True
+Libya,LBY,1990,2025,Africa,True
+Nigeria,NGA,1990,2025,Africa,True
+Qatar,QAT,1990,2018,Middle East,False
+Saudi Arabia,SAU,1990,2025,Middle East,True
+United Arab Emirates,ARE,1990,2025,Middle East,True
+Venezuela,VEN,1990,2025,South America,True
