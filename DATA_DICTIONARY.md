@@ -26,6 +26,7 @@ This document describes every table in the Global Oil Market Intelligence projec
 | `Fact_Oil_Prices` | date | `Date` | 9,520 | 1990-01-02 to 2026-06-29 |
 | `Dim_OPEC_Members` | country and membership period | `Country`, `Start_Year` | 19 | 1990-2025 |
 | `Dim_Geopolitical_Events` | event | `Event_ID` | 26 | 1990-08-02 to 2025-06-13 |
+- Some columns are not used by the dashboard. They are kept so the tables stay complete and traceable to the source files; the "Used in dashboard" column marks them.
 
 ## Dim_Country
 
