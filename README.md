@@ -82,7 +82,7 @@ Raw data is **not** included in this repository. See "Data and licensing" below.
 - Missing values are stored as NULL, never as 0.
 - Aggregate entities (regions, income groups, trade groupings) are excluded from country analysis.
 - Territories and dissolved entities are handled explicitly (for example Former U.S.S.R. stays in production history without an ISO code).
-- Net weight is retained for quality checks only; no dashboard page displays weight. Trade value in USD is the primary metric. Rows with inconsistent value-to-weight ratios (outside the analyst-chosen USD 50-2,000 per tonne range) are flagged "Implausible".
+- Trade weights that look inconsistent with value (outside USD 50-2,000 per tonne, an analyst-chosen range) are flagged "Implausible". Weights are kept as data-quality evidence and are not shown on any dashboard page; value in USD is the only trade amount shown.
 - The 1990-2025 window is applied in views, filters and measures; no rows are deleted.
 
 ## Limitations
@@ -110,6 +110,7 @@ All 7 pages were re-validated after a clean start (Power BI closed, reopened and
 | [Data Dictionary](DATA_DICTIONARY.md) | Tables, columns and definitions |
 | [ETL Documentation](ETL_DOCUMENTATION.md) | Data extraction, transformation and loading |
 | [Project Architecture](PROJECT_ARCHITECTURE.md) | Project structure and architecture |
+
 
 
 ## Project structure
@@ -154,11 +155,11 @@ No credentials are stored in this repository. Power BI connects with a read-only
 
 Raw data files and the Power BI file are not included in this repository. The processed tables in `data/processed/` are included and contain values derived from the sources below, including UN Comtrade trade values. Each source has its own terms of use; please read them before reusing or redistributing the data.
 
-- **World Bank**: licensed under CC BY 4.0 unless a dataset says otherwise. Attribution: The World Bank, World Bank Open Data. The OPEC and events tables, the year table and the MySQL load are separate steps (see ETL_DOCUMENTATION.md).
+- **World Bank**: licensed under CC BY 4.0 unless a dataset says otherwise. Attribution: The World Bank, World Bank Open Data. <!-- CHECK: replace with the exact indicator names from the metadata files, in the form "The World Bank: Dataset name: Data source" -->
 
 - **U.S. Energy Information Administration**: U.S. Government work in the public domain; credit requested.
 
-- **FRED**: Brent (DCOILBRENTEU) and WTI (DCOILWTICO) series from the U.S. Energy Information Administration, retrieved from FRED, Federal Reserve Bank of St. Louis. The OPEC and events tables, the year table and the MySQL load are separate steps (see ETL_DOCUMENTATION.md).
+- **FRED**: Brent (DCOILBRENTEU) and WTI (DCOILWTICO) series from the U.S. Energy Information Administration, retrieved from FRED, Federal Reserve Bank of St. Louis. <!-- CHECK: confirm the series Notes on FRED do not carry a copyright notice -->
 
 - **UN Comtrade**: United Nations Statistics Division. Data are subject to the UN Comtrade terms of use.
 
