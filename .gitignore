@@ -19,3 +19,6 @@ data/cleaned/
 
 # Power BI file (excluded for now; delete this line later to add it)
 *.pbix
+
+# Private notes
+INTERVIEW_PREPARATION.md
