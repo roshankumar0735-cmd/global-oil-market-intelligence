@@ -82,7 +82,7 @@ Raw data is **not** included in this repository. See "Data and licensing" below.
 - Missing values are stored as NULL, never as 0.
 - Aggregate entities (regions, income groups, trade groupings) are excluded from country analysis.
 - Territories and dissolved entities are handled explicitly (for example Former U.S.S.R. stays in production history without an ISO code).
-- Trade weights that look inconsistent with value (outside USD 50-2,000 per tonne, an analyst-chosen range) are flagged "Implausible" and excluded from weight metrics; value in USD is the primary trade metric.
+- Net weight is retained for quality checks only; no dashboard page displays weight. Trade value in USD is the primary metric. Rows with inconsistent value-to-weight ratios (outside the analyst-chosen USD 50-2,000 per tonne range) are flagged "Implausible".
 - The 1990-2025 window is applied in views, filters and measures; no rows are deleted.
 
 ## Limitations
@@ -100,6 +100,17 @@ Raw data is **not** included in this repository. See "Data and licensing" below.
 ## Validation
 
 All 7 pages were re-validated after a clean start (Power BI closed, reopened and refreshed from MySQL). For each page, independent SQL queries were run in MySQL Workbench and compared with the Power BI values (cards, tooltips, Top 10 lists, all 26 event rows). No mismatch was found. These are spot checks of selected years, countries and rows, not every cell of every visual.
+
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Data Sources](DATA_SOURCES.md) | Data sources and references |
+| [Data Dictionary](DATA_DICTIONARY.md) | Tables, columns and definitions |
+| [ETL Documentation](ETL_DOCUMENTATION.md) | Data extraction, transformation and loading |
+| [Project Architecture](PROJECT_ARCHITECTURE.md) | Project structure and architecture |
+
 
 ## Project structure
 
@@ -121,7 +132,7 @@ Global_Oil_Market_Intelligence/
 1. Install Python 3 and MySQL 8.0 with MySQL Workbench.
 2. Create a virtual environment and install the libraries: `pip install -r requirements.txt`
 3. Download the raw files from the sources above into `data/raw/` (same folder names as in the project structure).
-4. Run the pipeline from the project root: `python scripts/run_pipeline.py`. It rebuilds the country dimension and four fact tables and prints validation checks. <!-- CHECK: confirm what load_dim_opec_geo.py does and add the line for OPEC members, events and Dim_Year if it is part of the run order -->
+4. Run the pipeline from the project root: `python scripts/run_pipeline.py`. It rebuilds the country dimension and four fact tables and prints validation checks. The OPEC and events tables, the year table and the MySQL load are separate steps (see ETL_DOCUMENTATION.md).
 5. Create the database and tables with `sql/01_create_tables.sql`, copy the processed CSV files to the MySQL uploads folder, and load them with `sql/02_load_data.sql`. Run the checks in `sql/03_validation_queries.sql`.
 6. Create a read-only MySQL user for Power BI (use your own password; never commit it):
 
@@ -143,11 +154,11 @@ No credentials are stored in this repository. Power BI connects with a read-only
 
 Raw data files and the Power BI file are not included in this repository. The processed tables in `data/processed/` are included and contain values derived from the sources below, including UN Comtrade trade values. Each source has its own terms of use; please read them before reusing or redistributing the data.
 
-- **World Bank**: licensed under CC BY 4.0 unless a dataset says otherwise. Attribution: The World Bank, World Bank Open Data. <!-- CHECK: replace with the exact indicator names from the metadata files, in the form "The World Bank: Dataset name: Data source" -->
+- **World Bank**: licensed under CC BY 4.0 unless a dataset says otherwise. Attribution: The World Bank, World Bank Open Data. The OPEC and events tables, the year table and the MySQL load are separate steps (see ETL_DOCUMENTATION.md).
 
 - **U.S. Energy Information Administration**: U.S. Government work in the public domain; credit requested.
 
-- **FRED**: Brent (DCOILBRENTEU) and WTI (DCOILWTICO) series from the U.S. Energy Information Administration, retrieved from FRED, Federal Reserve Bank of St. Louis. <!-- CHECK: confirm the series Notes on FRED do not carry a copyright notice -->
+- **FRED**: Brent (DCOILBRENTEU) and WTI (DCOILWTICO) series from the U.S. Energy Information Administration, retrieved from FRED, Federal Reserve Bank of St. Louis. The OPEC and events tables, the year table and the MySQL load are separate steps (see ETL_DOCUMENTATION.md).
 
 - **UN Comtrade**: United Nations Statistics Division. Data are subject to the UN Comtrade terms of use.
 
