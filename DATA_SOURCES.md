@@ -31,7 +31,7 @@ Analysis period: **1990-2025**. Older rows are kept in the database for context 
   - Rows were pivoted to import and export columns for value and weight.
   - Names of countries with territorial changes (Germany, Belgium, Sudan) were standardised.
   - A missing weight stored as 0 next to a positive value was converted to NULL (321 export and 450 import cells).
-  - Weights outside USD 50-2,000 per tonne are flagged "Implausible" (analyst-chosen range); value in USD is the primary metric.
+  - Net weight is kept for quality checks only; no dashboard page shows weight, and value in USD is the only trade amount shown. Rows where value and weight are inconsistent (outside USD 50-2,000 per tonne, an analyst-chosen range) are flagged "Implausible".
   - Six reporters not found in the World Bank country list (AIA, COK, MSR, MTQ, MYT, WLF) are kept but cannot be joined to GDP or population.
 - **Known limitations:**
   - Data are reported by each country; a blank can mean "not reported" or "no flow". Exports are never inferred from imports.

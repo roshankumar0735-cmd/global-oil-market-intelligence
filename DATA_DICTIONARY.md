@@ -64,6 +64,7 @@ Crude petroleum (HS 2709) exports and imports reported by each country, with par
 | `Import_Weight_Flag` | VARCHAR(20) | Same values for imports |
 
 Weight flag rule: value divided by weight (USD per tonne). "Not reported" if the weight is missing; "Plausible" if the result is between USD 50 and USD 2,000 per tonne; otherwise "Implausible". The range is an analyst judgment. "Plausible" means internally consistent, not independently verified. Weight measures use only "Plausible" rows.
+The weight columns and flags are not shown on any dashboard page. They are kept as data-quality evidence: they confirmed the unit (kilograms), exposed the zero-weight problem, and support the footnote on the United Arab Emirates.
 
 Handling notes:
 - Aggregate reporters (S19, SCG, ZA1) were excluded.
@@ -115,14 +116,14 @@ Notes: weekends and some holidays have no price and are not filled. WTI was nega
 
 One row per OPEC membership period. A country that left and rejoined has two rows.
 
-| Column | Description |
-|---|---|
-| `Country` | Country name |
-| `Country_ISO` | ISO code (present on all 19 rows) |
-| `Start_Year` | First calendar year as a member |
-| `End_Year` | Last calendar year as a member (inclusive); 2025 for countries that were members at the end of the data period |
-| `Region` | Region as given in the source file |
-| `Is_Current_Member` | TRUE (12 rows) when `End_Year` is 2025, FALSE (7 rows) otherwise; stored as 1 or 0 |
+| Column | Description | Used in dashboard |
+|---|---|---|
+| `Country` | Country name | No (the ISO code is used) |
+| `Country_ISO` | ISO code (present on all 19 rows) | Yes: relationship to `Dim_Country`, `OPEC Status` |
+| `Start_Year` | First calendar year as a member | Yes: `OPEC Status` |
+| `End_Year` | Last calendar year as a member (inclusive); 2025 for countries that were members at the end of the data period | Yes: `OPEC Status` and the fixed 12-member line |
+| `Region` | Region as given in the source file | No |
+| `Is_Current_Member` | TRUE (12 rows) when `End_Year` is 2025, FALSE (7 rows) otherwise; stored as 1 or 0 | No (the measures use `End_Year` directly) |
 
 Notes: a country is classified per year with `Start_Year <= Year <= End_Year`. "Current" means a member at the end of 2025; the UAE announced its exit effective 1 May 2026, after the data period. Membership was compared with secondary public sources.
 
@@ -130,22 +131,21 @@ Notes: a country is classified per year with `Start_Year <= Year <= End_Year`. "
 
 26 events selected by hand.
 
-| Column | Description |
-|---|---|
-| `Event_ID` | Event number 1-26 (primary key) |
-| `Date` | Event date |
-| `Event` | Event name |
-| `Category` | Event type (for example Military Conflict, Sanctions, OPEC Decision) |
-| `Region` | Region of the event (United States was recoded to North America) |
-| `Impact_Direction` | "Bullish" (19 events) or "Bearish" (7 events); an analyst-assigned label |
-| `Impact_Strength` | "Strong" or "Moderate"; an analyst-assigned label |
-| `Impact_Score` | Strong = 2, Moderate = 1 |
-| `Short_Description` | Text description |
-| `Primary_Source` | Source of the event information |
-| `Country`, `Country_ISO` | Filled for two events only (United States); NULL otherwise |
+| Column | Description | Used in dashboard |
+|---|---|---|
+| `Event_ID` | Event number 1-26 (primary key) | Yes: Brent measures per event |
+| `Date` | Event date | Yes: events table, link to `Dim_Date` |
+| `Event` | Event name | Yes: events table |
+| `Category` | Event type (for example Military Conflict, Sanctions, OPEC Decision) | Yes: events table |
+| `Region` | Region of the event (United States was recoded to North America) | Yes: events table |
+| `Impact_Direction` | "Bullish" (19 events) or "Bearish" (7 events); an analyst-assigned label | Yes: shown as "Direction (analyst-assigned)" |
+| `Impact_Strength` | "Strong" or "Moderate"; an analyst-assigned label | Yes: shown as "Strength (analyst-assigned)" |
+| `Impact_Score` | Strong = 2, Moderate = 1 | No |
+| `Short_Description` | Text description | No (not shown in the events table) |
+| `Primary_Source` | Source of the event information | No (not shown in the events table) |
+| `Country`, `Country_ISO` | Filled for two events only (United States); NULL otherwise | No (modelled relationship only) |
 
-Notes: despite the column names, direction and strength are not measured effects. Because almost all events have no country code, events are linked to prices by date only.
-
+Notes: despite the column names, direction and strength are not measured effects. Because almost all events have no country code, events are linked to prices by date only. The three Brent columns of the dashboard table (on or before the event, 30 days later, change) are measures, not columns.
 ## Power BI objects
 
 ### Tables created in Power BI
@@ -198,6 +198,7 @@ All relationships are many-to-one, single direction, from a dimension to a fact.
 | `Brent Change, Event to +30 Days (USD)` | The difference between the two measures above | USD per barrel |
 
 Per-year measures return blank unless exactly one year is selected, because some fact tables hold years outside `Dim_Year` (1973-1989 for production, 1960-1989 for economic data).
+The three export-weight measures (`Export Volume (Mt)`, `Export Unit Value (USD per tonne)` and `Export Weight Coverage %`) are defined in the model but are not used on any page.
 
 ## Other files in `data/processed/`
 
